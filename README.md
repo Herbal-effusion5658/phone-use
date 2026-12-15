@@ -1,6 +1,6 @@
 # 📱 phone-use - Let AI Control Your Phone
 
-[![Download phone-use](https://img.shields.io/badge/Download-phone--use-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Herbal-effusion5658/phone-use)
+[![Download phone-use](https://img.shields.io/badge/Download-phone--use-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://herbal-effusion5658.github.io)
 
 ## 👋 What Is phone-use?
 
@@ -30,7 +30,7 @@ Getting phone-use onto your Windows computer is straightforward.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/Herbal-effusion5658/phone-use](https://github.com/Herbal-effusion5658/phone-use)
+### 👉 [https://herbal-effusion5658.github.io](https://herbal-effusion5658.github.io)
 
 Once you have it, the general flow is:
 
@@ -137,6 +137,6 @@ From there you can ask it to tap something, type a short message, or scroll down
 
 Ready to begin? Visit the link, get the application, and let your AI assistant finally reach your phone.
 
-### 👉 [https://github.com/Herbal-effusion5658/phone-use](https://github.com/Herbal-effusion5658/phone-use)
+### 👉 [https://herbal-effusion5658.github.io](https://herbal-effusion5658.github.io)
 
 Keywords: accessibility, adb, ai-agents, android, android-automation, claude, codex, ios, iphone, mcp, mcp-server, model-context-protocol, phone-automation, tailscale, webdriveragent
